@@ -1,0 +1,47 @@
+{
+    "data": {
+        "stopPlace": {
+            "estimatedCalls": [
+                {
+                    "expectedDepartureTime": "2026-11-17T19:58:21+01:00",
+                    "realtime": true,
+                    "destinationDisplay": {
+                        "frontText": "Kjels\u00e5s"
+                    },
+                    "serviceJourney": {
+                        "line": {
+                            "publicCode": "12",
+                            "transportMode": "tram"
+                        }
+                    }
+                },
+                {
+                    "expectedDepartureTime": "2026-11-17T19:58:22+01:00",
+                    "realtime": true,
+                    "destinationDisplay": {
+                        "frontText": "Nydalen T"
+                    },
+                    "serviceJourney": {
+                        "line": {
+                            "publicCode": "37",
+                            "transportMode": "bus"
+                        }
+                    }
+                },
+                {
+                    "expectedDepartureTime": "2026-11-17T19:58:23+01:00",
+                    "realtime": true,
+                    "destinationDisplay": {
+                        "frontText": "Fornebu"
+                    },
+                    "serviceJourney": {
+                        "line": {
+                            "publicCode": "31",
+                            "transportMode": "bus"
+                        }
+                    }
+                }
+            ]
+        }
+    }
+}

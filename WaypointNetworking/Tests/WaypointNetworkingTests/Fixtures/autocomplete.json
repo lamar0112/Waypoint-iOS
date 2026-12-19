@@ -1,0 +1,115 @@
+{
+    "geocoding": {
+        "version": "0.2",
+        "attribution": "http://pelias.mapzen.com/v1/attribution",
+        "engine": {
+            "name": "Photon",
+            "author": "Komoot",
+            "version": "1.2.0"
+        },
+        "timestamp": 1794941888527
+    },
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    10.75212,
+                    59.92219
+                ]
+            },
+            "properties": {
+                "id": "OSM:TopographicPlace:112306688",
+                "gid": "whosonfirst:address:OSM:TopographicPlace:112306688",
+                "layer": "address",
+                "source": "whosonfirst",
+                "source_id": "OSM:TopographicPlace:112306688",
+                "name": "Mathallen",
+                "street": "Vulkan",
+                "distance": 1.362,
+                "accuracy": "polygon",
+                "country_a": "NOR",
+                "county": "Oslo",
+                "county_gid": "whosonfirst:county:KVE:TopographicPlace:03",
+                "locality": "Oslo",
+                "locality_gid": "whosonfirst:locality:KVE:TopographicPlace:0301",
+                "label": "Mathallen, Oslo",
+                "category": [
+                    "poi",
+                    "food_court"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    18.953361,
+                    69.648934
+                ]
+            },
+            "properties": {
+                "id": "OSM:TopographicPlace:4715325378",
+                "gid": "whosonfirst:address:OSM:TopographicPlace:4715325378",
+                "layer": "address",
+                "source": "whosonfirst",
+                "source_id": "OSM:TopographicPlace:4715325378",
+                "name": "Mathallen",
+                "housenumber": "60",
+                "street": "Gr\u00f8nnegata",
+                "distance": 1149.454,
+                "accuracy": "point",
+                "country_a": "NOR",
+                "county": "Troms",
+                "county_gid": "whosonfirst:county:KVE:TopographicPlace:55",
+                "locality": "Troms\u00f8",
+                "locality_gid": "whosonfirst:locality:KVE:TopographicPlace:5501",
+                "label": "Mathallen, Troms\u00f8",
+                "category": [
+                    "poi",
+                    "restaurant"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.585285,
+                    59.219009
+                ]
+            },
+            "properties": {
+                "id": "OSM:TopographicPlace:11715720836",
+                "gid": "whosonfirst:address:OSM:TopographicPlace:11715720836",
+                "layer": "address",
+                "source": "whosonfirst",
+                "source_id": "OSM:TopographicPlace:11715720836",
+                "name": "M\u00e6lahallen",
+                "street": "Are Frodes veg",
+                "distance": 101.143,
+                "accuracy": "point",
+                "country_a": "NOR",
+                "county": "Telemark",
+                "county_gid": "whosonfirst:county:KVE:TopographicPlace:40",
+                "locality": "Skien",
+                "locality_gid": "whosonfirst:locality:KVE:TopographicPlace:4003",
+                "label": "M\u00e6lahallen, Skien",
+                "category": [
+                    "poi",
+                    "sports_centre"
+                ]
+            }
+        }
+    ],
+    "bbox": [
+        9.585285,
+        59.219009,
+        18.953361,
+        69.648934
+    ]
+}
